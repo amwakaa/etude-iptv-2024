@@ -3,6 +3,8 @@
 Projet Python de fin de semestre : un tableau de bord **Streamlit** interactif, pensé pour un public non technique,
 construit à partir de l'étude **Arcom / Ifop de juin 2024** publiée sur data.gouv.fr (Licence Ouverte 2.0, crédit : Arcom).
 
+**Application en ligne : <https://etude-iptv-2024.streamlit.app/>**
+
 Source des données : <https://www.data.gouv.fr/datasets/consommation-illicite-de-contenus-audiovisuels-en-iptv-2024>
 
 ## Contenu du dossier
