@@ -1,0 +1,12 @@
+# Thème du tableau de bord : « écran du soir » (sombre), accent corail
+[theme]
+base = "dark"
+primaryColor = "#ff8a6b"
+backgroundColor = "#101a22"
+secondaryBackgroundColor = "#1c2832"
+textColor = "#f2ede4"
+font = "sans serif"
+borderColor = "#2c3c48"
+
+[client]
+toolbarMode = "minimal"

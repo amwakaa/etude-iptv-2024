@@ -1,0 +1,8 @@
+# Environnement Python local (trop lourd, recréé avec pip install -r requirements.txt)
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+
+# Rapport PDF de test (python rapport_pdf.py)
+rapport_test.pdf

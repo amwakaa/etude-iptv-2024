@@ -1,0 +1,79 @@
+﻿colonne,libelle,groupe,source_brute
+id,Identifiant du répondant,Identifiant,
+sexe,Sexe,Profil,SEXE
+age,Âge (années),Profil,AGE
+tranche_age,Tranche d'âge,Profil,RAGE2
+csp,Catégorie socioprofessionnelle,Profil,PI1
+situation,Situation professionnelle,Profil,RS3
+revenu,Revenu net mensuel du foyer,Profil,RS5
+taille_commune,Taille de la commune,Profil,TAILCOM
+usage_appli,Utilise une application / un logiciel IPTV,Usages,UtilisentIPTVapplioulog
+usage_boitier,Utilise un boîtier / une clé HDMI IPTV,Usages,UtilisentIPTVboitier
+usage_liens,Utilise des liens vers des flux IPTV,Usages,UtilisentIPTVliens
+usage_tv_payante,Utilise une TV payante,Usages,UtilisentTVpayante
+usage_svod,Utilise une plateforme de SVOD,Usages,UtilisentSVOD
+nb_types_acces,Nombre de types d'accès IPTV utilisés (0 à 3),Usages,Utilisent*
+anciennete,Ancienneté d'usage de l'IPTV,Usages,Q21
+acces,Mode d'accès à l'IPTV,Usages,Q29
+acces_payant,Accès payant à l'IPTV,Usages,Q29
+sat_tv_payante,Satisfaction TV payante (0 à 10),Satisfaction,Q12_r1
+sat_svod,Satisfaction SVOD (0 à 10),Satisfaction,Q12_r2
+sat_iptv,Satisfaction IPTV (0 à 10),Satisfaction,Q12_r3
+contenu_01,Films,Contenus regardés,Q4_1
+contenu_02,Séries,Contenus regardés,Q4_2
+contenu_03,Sport,Contenus regardés,Q4_3
+contenu_04,Spectacles vivants,Contenus regardés,Q4_4
+contenu_05,Documentaires,Contenus regardés,Q4_5
+contenu_06,Programmes de divertissement,Contenus regardés,Q4_6
+contenu_07,Programmes de d’information / magazines,Contenus regardés,Q4_7
+contenu_08,Programmes jeunesse,Contenus regardés,Q4_8
+contenu_09,Chaînes étrangères,Contenus regardés,Q4_9
+contenu_10,Aucun de ces contenus,Contenus regardés,Q4_10
+decouverte_01,Des proches m’en ont parlé,Découverte de l'IPTV,Q16_1
+decouverte_02,"Par hasard, en navigant sur Internet, j’ai vu des articles, des conversations sur ces pratiques",Découverte de l'IPTV,Q16_2
+decouverte_03,J’ai été contacté par un commercial qui m’a proposé une offre,Découverte de l'IPTV,Q16_3
+decouverte_04,J’ai vu des magasins à l’étranger qui vendaient ce type de service,Découverte de l'IPTV,Q16_4
+decouverte_05,J’ai vu des magasins en France qui vendaient ce type de service,Découverte de l'IPTV,Q16_5
+decouverte_06,"J’ai vu une suggestion pour ce produit sur une plateforme de vente type Amazon, eBay, Cdiscount etc…",Découverte de l'IPTV,Q16_6
+decouverte_07,J’ai vu des publicités sur Internet,Découverte de l'IPTV,Q16_7
+decouverte_08,Des influenceurs en ont fait la publicité sur leurs réseaux,Découverte de l'IPTV,Q16_8
+decouverte_09,"J’ai vu des publicités sur les réseaux sociaux (Facebook, Twitter…)",Découverte de l'IPTV,Q16_9
+decouverte_10,"Autres, précisez :",Découverte de l'IPTV,Q16_10
+decouverte_11,Je ne m’en souviens plus,Découverte de l'IPTV,Q16_11
+motivation_01,C’est le seul moyen de trouver ce que je recherche,Motivations,Q18_1
+motivation_02,Cela me permet de limiter mes abonnements payants,Motivations,Q18_2
+motivation_03,Accès à une large offre de contenus sportifs,Motivations,Q18_3
+motivation_04,Accès à une large offre de films,Motivations,Q18_4
+motivation_05,Accès à une large offre de séries,Motivations,Q18_5
+motivation_06,Sont faciles à utiliser,Motivations,Q18_6
+motivation_07,Accès à des contenus gratuits ou à moindre frais,Motivations,Q18_7
+motivation_08,Accès à des contenus récents,Motivations,Q18_8
+motivation_09,Accès à des contenus qu’on ne trouve pas sur des services légaux,Motivations,Q18_9
+motivation_10,Permettent de consommer des contenus sans publicité,Motivations,Q18_10
+motivation_11,Accès à des chaînes étrangères non disponibles en France,Motivations,Q18_11
+motivation_12,Accès à des contenus que je ne peux pas consommer autrement sur des terminaux mobiles (porta,Motivations,Q18_12
+motivation_13,Sont plus faciles d’utilisation que les sites streaming ou de téléchargement,Motivations,Q18_13
+motivation_14,"Autres, précisez :",Motivations,Q18_14
+motivation_15,Aucune de ces raisons,Motivations,Q18_15
+risque_01,Exposer les enfants à des contenus inappropriés pour leur âge,Risques perçus,Q32_1
+risque_02,Dégrader mon installation électrique et mettre en danger mon habitat,Risques perçus,Q32_2
+risque_03,M’exposer à des virus informatiques,Risques perçus,Q32_3
+risque_04,"Être sanctionné, recevoir une amende",Risques perçus,Q32_4
+risque_05,"Fragiliser l’industrie du cinéma, du sport, de la télévision, mettre en danger les emplois des personnes y travaill",Risques perçus,Q32_5
+risque_06,Financer un réseau criminel,Risques perçus,Q32_6
+risque_07,"Qu’on utilise mes données personnelles sans mon autorisation (coordonnées bancaires, identités…)",Risques perçus,Q32_7
+risque_08,Aucun de ces risques,Risques perçus,Q32_8
+autre_service_netflix,Netflix,Autres services cités,Q11_*_other
+autre_service_amazon,Amazon Prime Video,Autres services cités,Q11_*_other
+autre_service_disney,Disney+,Autres services cités,Q11_*_other
+autre_service_canal,Canal+,Autres services cités,Q11_*_other
+autre_service_molotov,Molotov,Autres services cités,Q11_*_other
+autre_service_chaines_tv,"Chaînes et replay (TF1, M6, France TV…)",Autres services cités,Q11_*_other
+autre_service_fai,"Box internet (SFR, Free, Orange, Bouygues)",Autres services cités,Q11_*_other
+autre_service_appli_iptv,"Applis et listes IPTV (Smarters, Kodi, IPTV…)",Autres services cités,Q11_*_other
+autre_service_autres_plateformes,"Autres plateformes (YouTube, Rakuten, Pluto TV, OCS…)",Autres services cités,Q11_*_other
+autre_service_aucun,Aucun autre service,Autres services cités,Q11_*_other
+autre_service_texte,Autres services IPTV cités (texte libre),Questions ouvertes,Q11_*_other
+decouverte_autre_texte,Autre façon de découvrir l'IPTV (texte libre),Questions ouvertes,Q16_10_other
+motivation_autre_texte,Autre motivation (texte libre),Questions ouvertes,Q18_14_other
+poids,"Poids de redressement (calage Arcom sur sexe, âge, CSP)",Pondération,"SEXE, RAGE2, PI1"
